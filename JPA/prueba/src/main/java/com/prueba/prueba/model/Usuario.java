@@ -7,10 +7,10 @@ import jakarta.persistence.*;
 public class Usuario {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY) /* Contiene el atributo del autoincremento */
     private Long id;
 
-    @Column(nullable = false, length = 50)
+    @Column(nullable = false, length = 50) /* Esto significa que es NOT NULL y VARCAHR(50)*/
     private String nombre;
 
     @Column(unique = true)
